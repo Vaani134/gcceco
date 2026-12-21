@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>gcceco – Clear Thinking. Better Business Decisions.</title>
+<meta name="claude:search" content="Corporate consulting website for gcceco, a business, management and trade advisory firm. Visitors read about its services, working process and send an enquiry. Clean white layout with charcoal and golden-yellow accents. Similar to a consultancy brochure site.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Manrope:wght@600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#424242;--yel:#F5C400;--bg:#FFFFFF;--alt:#F7F7F5;--body:#555555;--line:#E7E7E7;--btn-ink:#2b2b2b;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--ink:#EDEDED;--bg:#1b1b1b;--alt:#232323;--body:#BDBDBD;--line:#3a3a3a}}
+:root[data-theme="dark"]{color-scheme:dark;--ink:#EDEDED;--bg:#1b1b1b;--alt:#232323;--body:#BDBDBD;--line:#3a3a3a}
+html{scroll-padding-top:80px;scroll-behavior:smooth}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--body);font:400 17px/1.65 Inter,system-ui,sans-serif}
+h1,h2,h3{font-family:Manrope,Inter,sans-serif;color:var(--ink);line-height:1.2;margin:0 0 .5em}
+h1{font-size:clamp(34px,5.5vw,60px);font-weight:700}
+h2{font-size:clamp(26px,3.5vw,38px);font-weight:700}
+h3{font-size:20px;font-weight:600}
+p{margin:0 0 1em}
+.wrap{max-width:1100px;margin:0 auto;padding:0 24px}
+header{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
+.bar{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:8px;font:700 28px Manrope,sans-serif;text-decoration:none;letter-spacing:-.5px}
+.logo .g{color:var(--ink)}.logo .e{color:var(--yel)}
+nav{display:flex;align-items:center;gap:26px}
+nav a{color:var(--ink);text-decoration:none;font-size:15px;font-weight:500}
+nav a:hover,nav a.on{color:var(--yel)}
+nav a.on{color:var(--ink);box-shadow:0 2px 0 var(--yel)}
+.btn{display:inline-block;background:var(--yel);color:var(--btn-ink);font:600 15px Inter,sans-serif;padding:13px 24px;border-radius:6px;text-decoration:none;border:2px solid var(--yel);cursor:pointer}
+.btn:hover{filter:brightness(.95)}
+.btn.ghost{background:transparent;color:var(--ink);border-color:var(--ink)}
+nav .btn{padding:9px 18px}
+nav a.btn{color:var(--btn-ink)}
+.menu{display:none;background:none;border:1px solid var(--line);border-radius:6px;padding:8px 12px;color:var(--ink);font:500 14px Inter}
+section{padding:84px 0}
+.alt{background:var(--alt)}
+.hero{padding:110px 0 100px}
+.hero p{max-width:640px;font-size:18px}
+.ctas{display:flex;gap:14px;flex-wrap:wrap;margin-top:28px}
+.eyebrow{display:block;width:44px;height:4px;background:var(--yel);margin-bottom:20px}
+.grid{display:grid;gap:22px;margin-top:36px}
+.g2{grid-template-columns:repeat(2,1fr)}.g3{grid-template-columns:repeat(3,1fr)}.g4{grid-template-columns:repeat(4,1fr)}
+.card{background:var(--bg);border:1px solid var(--line);border-radius:8px;padding:26px;box-shadow:0 1px 3px rgba(0,0,0,.04)}
+.alt .card{background:var(--bg)}
+.card p{margin:0}
+.card ul{margin:14px 0 0;padding-left:18px;font-size:15px}
+.num{font:700 14px Manrope;color:var(--yel);letter-spacing:1px;display:block;margin-bottom:10px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:48px;align-items:start}
+.cta{text-align:center}.cta p{max-width:600px;margin:0 auto 1.4em}
+form{display:grid;gap:16px}
+label{font-size:14px;font-weight:500;color:var(--ink);display:grid;gap:6px}
+input,select,textarea{font:inherit;padding:12px;border:1px solid var(--line);border-radius:6px;background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--yel);outline-offset:1px}
+.ok{display:none;padding:16px;border:1px solid var(--yel);border-radius:6px;color:var(--ink)}
+footer{background:#2f2f2f;color:#cfcfcf;padding:56px 0 28px;font-size:15px}
+footer .logo .g{color:#fff}
+footer a{color:#cfcfcf;text-decoration:none;display:block;margin-bottom:8px}footer a:hover{color:var(--yel)}
+footer h4{color:#fff;font:600 15px Manrope;margin:0 0 12px}
+.fg{display:grid;grid-template-columns:2fr 1fr 1.4fr;gap:40px}
+.copy{border-top:1px solid #4a4a4a;margin-top:36px;padding-top:20px;font-size:13px}
+.view{display:none}.view.show{display:block}
+@media(max-width:860px){
+.g3,.g4,.g2,.two,.fg{grid-template-columns:1fr}
+section{padding:60px 0}.hero{padding:70px 0}
+.menu{display:block}
+nav{display:none;position:absolute;left:0;right:0;top:68px;background:var(--bg);flex-direction:column;align-items:stretch;padding:18px 24px;gap:16px;border-bottom:1px solid var(--line)}
+nav.open{display:flex}
+.btn,.ctas .btn{width:100%;text-align:center}
+}
+.hero{position:relative;overflow:hidden;background:radial-gradient(640px circle at var(--mx,72%) var(--my,28%),rgba(245,196,0,.08),transparent 62%)}
+.hero .wrap{position:relative;z-index:1}
+.hero svg{position:absolute;right:0;top:0;height:100%;width:46%;z-index:0;pointer-events:none;color:var(--line)}
+.hero svg path{fill:none;stroke:currentColor;stroke-width:1;vector-effect:non-scaling-stroke}
+.hero svg path.y{stroke:var(--yel);stroke-width:2}
+.mask{display:block;overflow:hidden;padding-bottom:.08em}
+.mask>span{display:block}
+.rw{padding-bottom:44px}
+.rule{height:1px;background:var(--line);position:relative;transform-origin:left}
+.rule::after{content:"";position:absolute;left:0;top:-1px;width:64px;height:3px;background:var(--yel)}
+@media(max-width:860px){.hero svg{display:none}.rw{padding-bottom:32px}}
+@media (prefers-reduced-motion:no-preference){
+.m .mask>span{transform:translateY(105%);animation:up 1.1s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(var(--i,0)*110ms + 120ms)}
+.m .view.show .hero p,.m .view.show .hero .ctas{opacity:0;animation:fade 1s cubic-bezier(.22,1,.36,1) .55s forwards}
+.m .view.show .hero .ctas{animation-delay:.7s}
+.m .hero svg path{stroke-dasharray:1;stroke-dashoffset:1;animation:draw 1.8s cubic-bezier(.22,1,.36,1) forwards;animation-delay:calc(var(--d,0)*140ms + 200ms)}
+.m .rule{transform:scaleX(0);transition:transform 1.3s cubic-bezier(.22,1,.36,1)}
+.m .rule.in{transform:scaleX(1)}
+@keyframes up{to{transform:translateY(0)}}
+@keyframes fade{to{opacity:1}}
+@keyframes draw{to{stroke-dashoffset:0}}
+}
+</style>
+</head>
+<body>
+<header><div class="wrap bar">
+<a class="logo" href="#home" aria-label="gcceco home"><span><span class="g">gcc</span><span class="e">eco</span></span></a>
+<button class="menu" id="menu" aria-label="Menu">Menu</button>
+<nav id="nav">
+<a href="#home" data-v="home">Home</a><a href="#services" data-v="services">Services &amp; Capabilities</a><a href="#about" data-v="about">About Us</a><a href="#contact" data-v="contact">Contact</a>
+<a class="btn" href="#contact" data-v="contact">Let’s Talk</a>
+</nav></div></header>
+
+<main>
+<div class="view show" id="v-home">
+<section class="hero"><div class="wrap"><span class="eyebrow"></span>
+<h1><span class="mask"><span style="--i:0">Clear Thinking.</span></span><span class="mask"><span style="--i:1">Better Business Decisions.</span></span></h1>
+<p>At gcceco, we help businesses navigate challenges, identify opportunities and make informed decisions. Through practical business, management and trade advisory, we bring clarity to complex situations and help organisations move forward with confidence.</p>
+<div class="ctas"><a class="btn" href="#services" data-v="services">Explore Our Services</a><a class="btn ghost" href="#contact" data-v="contact">Let’s Start a Conversation</a></div></div></section>
+
+<section class="alt" id="about"><div class="wrap two"><div><h2>Helping Businesses Move Forward</h2></div><div>
+<p>Every business faces decisions that shape its future. Whether it is improving operations, exploring new markets, managing business challenges or planning the next stage of growth, having the right perspective matters.</p>
+<p>gcceco works with businesses to understand their needs, assess available opportunities and develop practical ways forward.</p>
+<p><strong style="color:var(--ink)">Our approach is simple: understand the business, identify what matters and recommend actions that make sense.</strong></p></div></div></section>
+
+<section><div class="wrap"><h2>Business Challenges. Practical Solutions.</h2>
+<p style="max-width:700px">We provide advisory support across key areas of business management, strategy and trade. Our work is focused on helping organisations make better decisions and approach opportunities with greater clarity.</p>
+<div class="grid g2">
+<div class="card"><h3>Business Strategy &amp; Planning</h3><p>We help businesses evaluate their current position, define priorities and develop a clear direction for future growth.</p></div>
+<div class="card"><h3>Trade &amp; Market Advisory</h3><p>We help organisations understand market opportunities, assess trade-related considerations and make informed decisions when exploring new business markets.</p></div>
+<div class="card"><h3>Operations &amp; Process Improvement</h3><p>We help identify operational challenges, review existing processes and explore ways to improve efficiency and coordination.</p></div>
+<div class="card"><h3>Business Growth &amp; Development</h3><p>We support businesses in evaluating growth opportunities, strengthening business plans and identifying practical areas for development.</p></div></div>
+<div class="ctas"><a class="btn ghost" href="#services" data-v="services">View All Capabilities</a></div></div></section>
+
+<section class="alt"><div class="wrap"><h2>A Practical Approach to Business Consulting</h2>
+<p>Good consulting starts with understanding the business, not offering one-size-fits-all answers. At gcceco, we believe that effective advice should be clear, relevant and practical.</p>
+<div class="grid g4">
+<div class="card"><h3>Understanding First</h3><p>We take time to understand your business, objectives and challenges.</p></div>
+<div class="card"><h3>Clear Direction</h3><p>We help identify priorities and possible ways forward.</p></div>
+<div class="card"><h3>Practical Recommendations</h3><p>We focus on realistic recommendations that consider your business needs.</p></div>
+<div class="card"><h3>Collaborative Working</h3><p>We believe in working closely with clients throughout the process.</p></div></div></div></section>
+
+<section><div class="wrap"><h2>From Understanding to Action</h2>
+<div class="grid g4">
+<div class="card"><span class="num">STEP 01</span><h3>Understand</h3><p>We begin by understanding your organisation, business goals and current challenges.</p></div>
+<div class="card"><span class="num">STEP 02</span><h3>Assess</h3><p>We review relevant information, identify important gaps and evaluate possible opportunities.</p></div>
+<div class="card"><span class="num">STEP 03</span><h3>Recommend</h3><p>We present clear findings and practical recommendations based on your requirements.</p></div>
+<div class="card"><span class="num">STEP 04</span><h3>Support</h3><p>Where required, we work alongside your team to help move agreed recommendations towards implementation.</p></div></div></div></section>
+
+<section class="alt cta"><div class="wrap"><h2>Every Business Decision Starts with a Conversation.</h2>
+<p>Whether you are exploring a new opportunity, addressing a business challenge or planning your next move, gcceco is ready to understand your requirements. Let’s discuss how we can help.</p>
+<a class="btn" href="#contact" data-v="contact">Get in Touch</a></div></section>
+</div>
+
+<div class="view" id="v-services">
+<section class="hero"><div class="wrap"><span class="eyebrow"></span>
+<h1><span class="mask"><span style="--i:0">Practical Expertise for</span></span><span class="mask"><span style="--i:1">Better Business Outcomes.</span></span></h1>
+<p>Every organisation has different priorities, challenges and opportunities. gcceco provides business and trade advisory support designed around your requirements, helping you evaluate situations, make informed decisions and identify practical ways forward.</p>
+<div class="ctas"><a class="btn" href="#contact" data-v="contact">Discuss Your Requirements</a></div></div></section>
+
+<section class="alt"><div class="wrap two"><div><h2>Advisory That Understands Your Business</h2></div><div>
+<p>Business decisions often involve several connected factors, from market conditions and operational requirements to costs, resources and long-term objectives.</p>
+<p>Our consulting approach focuses on understanding these factors and helping businesses see the bigger picture. We work towards providing clear insights, structured thinking and recommendations that support better business decisions.</p></div></div></section>
+
+<section><div class="wrap"><h2>Our Core Capabilities</h2><div class="grid g3" id="caps"></div></div></section>
+
+<section class="alt"><div class="wrap"><h2>A Clear Process. A Practical Direction.</h2>
+<div class="grid g4">
+<div class="card"><span class="num">01</span><h3>Discover</h3><p>We understand your business, objectives, expectations and challenges.</p></div>
+<div class="card"><span class="num">02</span><h3>Evaluate</h3><p>We assess the situation, review relevant information and identify key opportunities or concerns.</p></div>
+<div class="card"><span class="num">03</span><h3>Advise</h3><p>We provide clear recommendations and outline practical options for moving forward.</p></div>
+<div class="card"><span class="num">04</span><h3>Progress</h3><p>We help structure the next steps and provide agreed support as your business moves ahead.</p></div></div></div></section>
+
+<section><div class="wrap two"><div><h2>Supporting Businesses at Different Stages</h2>
+<p>Our advisory approach is designed to accommodate different business requirements and organisational priorities.</p></div>
+<div><p style="color:var(--ink);font-weight:500">We aim to work with:</p>
+<ul style="padding-left:20px;margin:0"><li>Established businesses looking to improve performance.</li><li>Growing organisations planning their next stage of development.</li><li>Businesses exploring new markets and trade opportunities.</li><li>Management teams reviewing strategy and operations.</li><li>Organisations seeking an independent perspective on business challenges.</li></ul></div></div></section>
+
+<section class="alt cta"><div class="wrap"><h2>Let’s Understand Your Business. Together.</h2>
+<p>Every business has its own challenges and opportunities. Tell us what you are working towards, and let’s explore how gcceco can support your objectives.</p>
+<a class="btn" href="#contact" data-v="contact">Start a Conversation</a></div></section>
+</div>
+
+<section id="contact"><div class="wrap two"><div>
+<span class="eyebrow"></span><h2>Let’s Start a Business Conversation.</h2>
+<p>Have a business challenge, a new opportunity or an idea you would like to explore? We would be happy to understand your requirements and discuss how gcceco may be able to support you.</p>
+<h3 style="margin-top:28px">Prefer a Direct Conversation?</h3>
+<p>Email: [Official Business Email]<br>Phone: [Official Business Phone]</p></div>
+<div><form id="f">
+<label>Full Name<input name="name" required autocomplete="name"></label>
+<label>Company Name<input name="company" autocomplete="organization"></label>
+<label>Business Email<input name="email" type="email" required autocomplete="email"></label>
+<label>Phone Number (Optional)<input name="phone" type="tel" autocomplete="tel"></label>
+<label>Area of Interest<select name="area"><option>Business Strategy &amp; Management</option><option>Trade &amp; Market Advisory</option><option>Operations &amp; Process Improvement</option><option>Business Growth &amp; Development</option><option>Research &amp; Business Insights</option><option>Advisory &amp; Implementation Support</option></select></label>
+<label>Tell Us About Your Requirements<textarea name="msg" rows="5" required></textarea></label>
+<button class="btn" type="submit">Send Enquiry</button>
+<div class="ok" id="ok" role="status">Thank you. Your enquiry is noted and we will be in touch shortly.</div>
+</form></div></div></section>
+</main>
+
+<footer><div class="wrap"><div class="fg">
+<div><a class="logo" href="#home" style="margin-bottom:12px"><span><span class="g">gcc</span><span class="e">eco</span></span></a>
+<p style="color:#fff;font-weight:500;margin-bottom:8px">Clear Thinking. Better Business Decisions.</p>
+<p>Practical business, management and trade advisory to help organisations navigate challenges and move forward with confidence.</p></div>
+<div><h4>Quick Links</h4><a href="#home" data-v="home">Home</a><a href="#services" data-v="services">Services &amp; Capabilities</a><a href="#about" data-v="about">About Us</a><a href="#contact" data-v="contact">Contact</a></div>
+<div><h4>Contact</h4><p>Email: [Official Business Email]<br>Phone: [Official Business Phone]<br>Location: [Business Location]</p></div></div>
+<div class="copy">© 2026 gcceco. All Rights Reserved.</div></div></footer>
+
+<script>
+var caps=[
+["Business Strategy & Management","A clear business direction helps organisations focus their resources and make better decisions. We support businesses in reviewing their current position, identifying priorities and developing practical strategies aligned with their objectives.",["Business strategy and planning","Business performance assessment","Management advisory","Strategic opportunity evaluation","Business development planning"]],
+["Trade & Market Advisory","Entering markets, managing trade activities and understanding changing business conditions require careful planning. We help businesses evaluate market opportunities, understand relevant trade considerations and make informed decisions.",["Market research and opportunity assessment","Trade-related business advisory","Market entry planning","Trade process assessment","Business expansion considerations"]],
+["Operations & Process Improvement","Efficient operations help businesses manage resources, coordinate activities and improve everyday performance. We help organisations review existing processes, identify areas that need attention and explore practical improvements.",["Operational assessment","Process review and improvement","Workflow optimisation","Resource utilisation","Operational planning"]],
+["Business Growth & Development","Growth requires more than identifying an opportunity. Businesses need to evaluate its potential, understand the requirements and plan the right approach.",["Growth opportunity assessment","Business development strategy","Expansion planning","Commercial opportunity evaluation","Partnership opportunity assessment"]],
+["Research & Business Insights","Good decisions depend on having relevant information and understanding what it means for the business. We help businesses organise available information and identify insights that support planning.",["Business and market research","Industry and competitor analysis","Business opportunity research","Market trend assessment","Decision-support insights"]],
+["Advisory & Implementation Support","A good recommendation is valuable only when it can be translated into action. We support clients in structuring next steps, coordinating priorities and reviewing progress.",["Action planning","Project and initiative support","Implementation coordination","Progress reviews","Ongoing advisory support"]]];
+var esc=function(s){return s.replace(/&/g,"&amp;")};
+document.getElementById("caps").innerHTML=caps.map(function(c,i){return '<div class="card"><span class="num">0'+(i+1)+'</span><h3>'+esc(c[0])+'</h3><p>'+c[1]+'</p><ul>'+c[2].map(function(a){return '<li>'+a+'</li>'}).join("")+'</ul></div>'}).join("");
+
+var nav=document.getElementById("nav");
+document.getElementById("menu").onclick=function(){nav.classList.toggle("open")};
+function route(){
+  var h=(location.hash||"#home").slice(1);
+  var v=h==="services"?"services":"home";
+  document.getElementById("v-home").classList.toggle("show",v==="home");
+  document.getElementById("v-services").classList.toggle("show",v==="services");
+  document.querySelectorAll("nav a[data-v]").forEach(function(a){a.classList.toggle("on",!a.classList.contains("btn")&&a.getAttribute("data-v")===(h==="home"||h==="services"?h:h))});
+  nav.classList.remove("open");
+  setTimeout(function(){
+    if(h==="contact"||h==="about"){var el=document.getElementById(h);if(el){el.scrollIntoView()}}
+    else window.scrollTo(0,0);
+  },0);
+}
+window.addEventListener("hashchange",route);route();
+var calm=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+if(!calm)document.documentElement.classList.add("m");
+// hairline architectural frame in each hero, echoing the logo's offset bars
+var P=['M40 60H360V340H40Z','M40 130H360','M40 200H360','M40 270H360','M130 60V340','M220 60V340','M310 60V340'];
+document.querySelectorAll(".hero").forEach(function(h){
+  var s='<svg viewBox="0 0 400 400" preserveAspectRatio="xMaxYMid meet" aria-hidden="true">'+P.map(function(d,i){return '<path pathLength="1" style="--d:'+i+'" d="'+d+'"/>'}).join('')+'<path class="y" pathLength="1" style="--d:7" d="M90 168H250"/><path class="y" pathLength="1" style="--d:8" d="M150 232H310"/></svg>';
+  h.insertAdjacentHTML("afterbegin",s);
+  if(!calm){var t=0;h.addEventListener("pointermove",function(e){if(t)return;t=requestAnimationFrame(function(){var r=h.getBoundingClientRect();h.style.setProperty("--mx",((e.clientX-r.left)/r.width*100)+"%");h.style.setProperty("--my",((e.clientY-r.top)/r.height*100)+"%");t=0})})}
+});
+// scroll-linked section dividers
+var rules=[];
+document.querySelectorAll("section:not(.hero)").forEach(function(sec){
+  var w=document.createElement("div");w.className="wrap rw";w.innerHTML='<div class="rule"></div>';
+  sec.insertBefore(w,sec.firstChild);rules.push(w.firstChild);
+});
+if("IntersectionObserver"in window&&!calm){
+  var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.6});
+  rules.forEach(function(r){io.observe(r)});
+}else{rules.forEach(function(r){r.classList.add("in")})}
+document.getElementById("f").onsubmit=function(e){e.preventDefault();document.getElementById("ok").style.display="block";this.reset()};
+</script>
+</body>
+</html>
